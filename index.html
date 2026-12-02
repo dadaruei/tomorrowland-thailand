@@ -485,6 +485,12 @@
       #vip-cover .vip-countdown-block { margin-bottom: 20px; }
     }
 
+    /* Long synced text must never expand itinerary cards. */
+    #itinerary-list, #itinerary-list article, #itinerary-list article div,
+    #itinerary-list p, #itinerary-list h3, #itinerary-list a,
+    #hotels-grid, #crew-flights-grid, #van-grid, #dining-grid,
+    #collection-grid, #shopping-grid { min-width: 0; max-width: 100%; overflow-wrap: anywhere; }
+    #itinerary-list a, #itinerary-list button { white-space: normal; max-width: 100%; }
   </style>
 <style>
 #collection-tabs{scrollbar-width:thin;scrollbar-color:#8e692b transparent}
@@ -783,6 +789,7 @@
 <button type="button" data-collection-tab="夜市／市集" class="collection-tab">🏮 夜市／市集</button>
 <button type="button" data-collection-tab="酒吧／夜生活" class="collection-tab">🍸 酒吧／夜生活</button>
 <button type="button" data-collection-tab="景點／體驗" class="collection-tab">📸 景點／體驗</button>
+<button type="button" data-collection-tab="購物伴手禮" class="collection-tab">🛍️ 購物伴手禮</button>
 <button type="button" data-collection-tab="按摩／SPA" class="collection-tab">💆 按摩／SPA</button>
 </div>
           <div class="mt-4 space-y-3" aria-label="搜尋與篩選收藏">
@@ -871,7 +878,7 @@
           <!-- Day 3 Early Departure Notice (Shown only on All Days or Day 3) -->
           <div id="day3-closing-notice" class="p-4 rounded-2xl bg-rose-500/10 border border-rose-400/30 text-xs text-rose-100 leading-relaxed">
             <strong class="text-rose-300">閉幕夜散場提醒 (12/13 週日)：</strong>
-            Swedish House Mafia 壓軸時段為 22:50–23:50，官方活動至 23:59；團隊預計於 <strong>23:30 左右主動提早離場</strong>前往官方接駁乘車處，避開閉幕萬人散場車潮（可依現場氣氛與 DJ 演出彈性調整）。
+            Swedish House Mafia 壓軸時段為 22:50–23:50，官方活動至 23:59；聖雯、中偉預計 23:15–23:30 提早離場搭接駁；其他團員可看完整場，依現場狀況彈性離場。
           </div>
         </div>
       </section>
@@ -946,7 +953,7 @@
     const NAV_STATE_KEY = "tml2026_nav_state_v221";
 
     // Departure & Trip End in Taiwan Time (UTC+8)
-    const DEPARTURE_TPE_MS = new Date("2026-12-09T00:00:00+07:00").getTime();
+    const DEPARTURE_TPE_MS = new Date("2026-12-09T00:00:00+08:00").getTime();
     const TRIP_END_TPE_MS = new Date("2026-12-17T23:59:59+08:00").getTime();
 
     let isCoverVisible = true;
@@ -968,7 +975,7 @@
       { id: "shoes", label: "超好走的運動鞋（The Gathering 需步行 25 分鐘上坡）", checked: false },
       { id: "jacket", label: "輕便薄外套（會場深夜與冷氣商場防風保暖）", checked: false },
       { id: "powerbank", label: "大容量行動電源 ＆ 充電線（登機務必放隨身行李）", checked: false },
-      { id: "electrolytes", label: "電解質發泡錠 / 維他命 C ＆ 個人常備藥品", checked: false }
+      { id: "cash20000", label: "準備等值 20,000 泰銖的現金", checked: false }
     ];
 
     function getBangkokIsoDate() {
@@ -1356,6 +1363,14 @@
       return { cls: 'border-amber-400/30 bg-amber-400/10 text-amber-200', text: rawLabel || '待確認' };
     }
 
+    function publicItineraryNote(e) {
+      let note = String(e.note || '');
+      if (/離開 First One 夜市/.test(e.title || '')) {
+        note = note.split('【分流導航】')[0].replace(/網站獨立返程卡片需附[^。]*。/g, '請使用下方分流導航按鈕。');
+      }
+      return note.replace(/https?:\/\/[^\s；，。！？、）】]+/g, '（連結見下方）').trim();
+    }
+
     function renderItinerary() {
       const container = document.getElementById('itinerary-list');
       const empty = document.getElementById('empty-search-state');
@@ -1405,7 +1420,7 @@
                 </div>
                 <h3 class="font-bold text-white text-base sm:text-lg">${highlightSafe(e.title, searchQuery)}</h3>
                 ${e.location ? `<p class="mt-2 text-xs sm:text-sm text-amber-100/85">📍 ${highlightSafe(e.location, searchQuery)}</p>` : ''}
-                ${e.note ? `<p class="mt-2 text-xs sm:text-sm leading-relaxed text-slate-300 whitespace-pre-line">${highlightSafe(e.note, searchQuery)}</p>` : ''}
+                ${e.note ? `<p class="mt-2 text-xs sm:text-sm leading-relaxed text-slate-300 whitespace-pre-line">${highlightSafe(publicItineraryNote(e), searchQuery)}</p>` : ''}
                 ${d.day === 3 && /老街|Yomjinda/.test(e.title || "") ? `<button type="button" onclick="openRayongGuide()" class="mt-3 inline-flex max-w-full items-center rounded-lg border border-amber-400/50 bg-amber-500/10 px-3 py-2 text-sm font-semibold text-amber-200 hover:bg-amber-500/20" style="width:auto;white-space:nowrap;font-size:13px;padding:8px 10px;line-height:1.3">📖 查看老街漫步攻略 ↗</button>` : ''}
                 ${hasActions ? `
                   <div class="flex flex-wrap gap-2 mt-3">
@@ -1857,7 +1872,7 @@
 
     // Sanitized, static candidate data for local preview. No spreadsheet credentials or private source data.
         let collectionItems = [];
-    const collectionCategoryIcons = {'美食餐廳':'🍽️','咖啡甜點':'🍰','景點市集':'🏮','景點體驗':'📸','酒吧夜生活':'🍸','按摩 SPA':'💆'};
+    const collectionCategoryIcons = {'美食餐廳':'🍽️','咖啡甜點':'🍰','景點市集':'🏮','景點體驗':'📸','酒吧夜生活':'🍸','按摩 SPA':'💆','購物伴手禮':'🛍️'};
     let publicCollectionItems = collectionItems.filter(x => !/男士按摩|男性按摩|male massage|men.s massage|gay massage/i.test([x.name,x.description,x.category].join(' ')));
     function renderCollections() {
       const area = document.getElementById('collection-area').value;
@@ -1866,7 +1881,7 @@
       const q = document.getElementById('collection-search').value.trim().toLocaleLowerCase();
       const date = document.getElementById('collection-date').value;
       const includeAnyDate = document.getElementById('collection-any-date').checked;
-      const matches = publicCollectionItems.filter(x => (!area || x.area === area) && (category === '全部' || (category === '餐廳／小吃' && x.category === '美食餐廳') || (category === '咖啡／甜點' && x.category === '咖啡甜點') || (category === '夜市／市集' && x.category === '景點市集') || (category === '酒吧／夜生活' && x.category === '酒吧夜生活') || (category === '景點／體驗' && x.category === '景點體驗') || (category === '按摩／SPA' && x.category === '按摩 SPA')) && (!priority || x.priority === priority) && (!date || String(x.dates||'不限日期').split(',').includes(date) || (includeAnyDate && (x.dates === '不限日期' || !x.dates))) && (!q || [x.name,x.area,x.category,x.description,x.address].some(v => String(v||'').toLocaleLowerCase().includes(q))));
+      const matches = publicCollectionItems.filter(x => (!area || x.area === area) && (category === '全部' || (category === '餐廳／小吃' && x.category === '美食餐廳') || (category === '咖啡／甜點' && x.category === '咖啡甜點') || (category === '夜市／市集' && x.category === '景點市集') || (category === '酒吧／夜生活' && x.category === '酒吧夜生活') || (category === '景點／體驗' && x.category === '景點體驗') || (category === '按摩／SPA' && x.category === '按摩 SPA') || (category === '購物伴手禮' && x.category === '購物伴手禮')) && (!priority || x.priority === priority) && (!date || String(x.dates||'不限日期').split(',').includes(date) || (includeAnyDate && (x.dates === '不限日期' || !x.dates))) && (!q || [x.name,x.area,x.category,x.description,x.address].some(v => String(v||'').toLocaleLowerCase().includes(q))));
       document.getElementById('collection-count').textContent = '顯示 ' + matches.length + ' / ' + publicCollectionItems.length + ' 筆公開收藏';
       document.getElementById('collection-grid').innerHTML = matches.length ? matches.map(x => {
         const query = x.name + ' ' + x.address;
@@ -2208,7 +2223,10 @@
     function getChecklist() {
       try {
         const saved = localStorage.getItem(STORAGE_KEY);
-        if (saved) return JSON.parse(saved);
+        if (saved) {
+          const previous = JSON.parse(saved);
+          if (Array.isArray(previous)) return defaultChecklist.map(item => ({...item, checked: previous.some(old => old.id === item.id && old.checked === true)}));
+        }
       } catch (e) {}
       return JSON.parse(JSON.stringify(defaultChecklist));
     }

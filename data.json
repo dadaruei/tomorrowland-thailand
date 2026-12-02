@@ -772,6 +772,21 @@
           "booking_ref": ""
         },
         {
+          "time": "23:15–23:30",
+          "title": "聖雯、中偉提前離場搭官方接駁",
+          "location": "Wisdom Valley → Holiday Inn Express Rayong",
+          "note": "兩人提前離場返回飯店整理行李及休息，其他團員依現場狀況彈性離場。",
+          "type": "transport",
+          "status": "confirmed",
+          "map_url": "",
+          "sub_tags": "",
+          "card_summary": "兩人提前離場返回飯店整理行李及休息，其他團員依現場狀況彈性離場。",
+          "local_name": "",
+          "local_address": "",
+          "contact_phone": "",
+          "booking_ref": ""
+        },
+        {
           "time": "23:50",
           "title": "搭乘大會專屬接駁專車返回飯店【彈性離場】",
           "location": "Wisdom Valley ➔ Holiday Inn Express Rayong",
@@ -794,6 +809,36 @@
       "theme": "Day 6",
       "events": [
         {
+          "time": "03:30–06:00",
+          "title": "聖雯、中偉專車送機（KKday 已預訂）",
+          "location": "Holiday Inn Express Rayong → BKK",
+          "note": "03:30–03:45 從飯店出發，預計 05:30–06:00 抵達 BKK。",
+          "type": "transport",
+          "status": "confirmed",
+          "map_url": "",
+          "sub_tags": "",
+          "card_summary": "03:30–03:45 從飯店出發，預計 05:30–06:00 抵達 BKK。",
+          "local_name": "",
+          "local_address": "",
+          "contact_phone": "",
+          "booking_ref": ""
+        },
+        {
+          "time": "08:25–13:05",
+          "title": "長榮航空 BR62 返台",
+          "location": "BKK → TPE",
+          "note": "聖雯、中偉搭乘 BR62，泰國時間 08:25 起飛，台灣時間 13:05 抵達。",
+          "type": "flight",
+          "status": "confirmed",
+          "map_url": "",
+          "sub_tags": "",
+          "card_summary": "聖雯、中偉搭乘 BR62，泰國時間 08:25 起飛，台灣時間 13:05 抵達。",
+          "local_name": "",
+          "local_address": "",
+          "contact_phone": "",
+          "booking_ref": ""
+        },
+        {
           "time": "08:00–12:00",
           "title": "飯店早餐退房 ＆ VIP專車直奔曼谷",
           "location": "羅勇 ➔ 曼谷 (經國道7號公路)",
@@ -812,7 +857,7 @@
           "time": "12:00–12:30",
           "title": "抵達曼谷 83 Siam Fandee Cafe 寄放行李",
           "location": "83 Siam Fandee Cafe / 83 Siamfandee Suites",
-          "note": "約 12:00 抵達曼谷，先到 83 Siam Fandee Cafe 寄放行李（房東已確認可寄放；83 Siamfandee Suites 是否可提前入住待確認）。4 人當晚入住 83 Siamfandee Suites，2 人入住 Every Surawong（聖雯、中偉已於羅勇脫團自行安排）。行李寄放妥當後，司機繼續載六人前往鄭王廟附近享用午餐。",
+          "note": "約 12:00 抵達曼谷，先到 83 Siam Fandee Cafe 寄放行李（房東已確認可寄放；83 Siamfandee Suites 是否可提前入住待確認）。4 人當晚入住 83 Siamfandee Suites，2 人入住 Every Surawong（聖雯、中偉已提前搭機返台）。行李寄放妥當後，司機繼續載六人前往鄭王廟附近享用午餐。",
           "type": "accommodation",
           "status": "confirmed",
           "map_url": "https://www.google.com/maps/search/?api=1&query=83%20Sap%20Road%2C%20Bang%20Rak%2C%20Bangkok%2010500%2C%20Thailand",
@@ -902,7 +947,7 @@
           "time": "22:30–23:30",
           "title": "離開 First One 夜市 → 返回各自住宿",
           "location": "First One Night Market Talat Phlu → 83 Siamfandee Suites / Every Surawong",
-          "note": "22:30 預計離開夜市（非抵達住宿時間），六人依住宿分流：4 人返回 83 Siamfandee Suites、2 人（Tara、Rex）返回 Every Surawong。可各自叫 Grab / 計程車，或由 BTS Talat Phlu 站搭乘大眾運輸；實際轉乘路線、末班車及步行距離待確認，不另安排包車。網站獨立返程卡片需附 BTS Talat Phlu、83 Siamfandee Suites、Every Surawong 地圖入口。\n【分流導航】4 人回 83 Siamfandee Suites：https://www.google.com/maps/search/?api=1&query=83%20Sap%20Road%2C%20Bang%20Rak%2C%20Bangkok%2010500%2C%20Thailand；Tara、Rex 回 Every Surawong：https://www.google.com/maps/search/?api=1&query=142%2F4-5%20Soi%20Suksan%2C%20Surawong%20Road%2C%20Sipraya%2C%20Bangrak%2C%20Bangkok%2010500%2C%20Thailand。本卡主 map_url 僅指向 83 Siamfandee Suites，另一組請使用上述獨立連結。",
+          "note": "22:30 預計離開夜市（非抵達住宿時間），六人依住宿分流：4 人返回 83 Siamfandee Suites、2 人（Tara、Rex）返回 Every Surawong。可各自叫 Grab / 計程車，或由 BTS Talat Phlu 站搭乘大眾運輸；實際轉乘路線、末班車及步行距離待確認，不另安排包車。請使用下方分流導航按鈕。",
           "type": "accommodation",
           "status": "verify",
           "map_url": "https://www.google.com/maps/search/?api=1&query=83%20Sap%20Road%2C%20Bang%20Rak%2C%20Bangkok%2010500%2C%20Thailand",
@@ -1320,20 +1365,20 @@
       "origin": "台北 (TPE)",
       "outbound_flight": "泰國獅航 SL397",
       "outbound_info": "12/9 16:40 TPE ➔ 19:35 DMK",
-      "inbound_flight": "自行安排",
-      "inbound_info": "12/14 羅勇脫團單飛",
-      "duration": "6天5夜 (後續自理)",
-      "return_date": "2026-12-14 (脫團)"
+      "inbound_flight": "長榮航空 BR62",
+      "inbound_info": "12/14 08:25 BKK ➔ 13:05 TPE",
+      "duration": "6天5夜",
+      "return_date": "2026-12-14"
     },
     {
       "name": "中偉",
       "origin": "曼谷 (提前抵達)",
       "outbound_flight": "先行抵達曼谷",
       "outbound_info": "12/8 已在曼谷 / 12/9 DMK接機聖雯",
-      "inbound_flight": "自行安排",
-      "inbound_info": "12/14 羅勇脫團單飛",
-      "duration": "6天5夜 (後續自理)",
-      "return_date": "2026-12-14 (脫團)"
+      "inbound_flight": "長榮航空 BR62",
+      "inbound_info": "12/14 08:25 BKK ➔ 13:05 TPE",
+      "duration": "7天6夜",
+      "return_date": "2026-12-14"
     },
     {
       "name": "豪謙",
