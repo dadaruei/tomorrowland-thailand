@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "google-sheets",
-  "updated": "2026-12-03 21:57",
+  "updated": "2026-12-03 23:59",
   "items": [
     {
       "area": "Asok／Phrom Phong",
@@ -666,8 +666,20 @@
     {
       "area": "羅勇",
       "category": "按摩 SPA",
+      "name": "Ruan Thai Rayong 2495（Thai House Massage 1952）",
+      "priority": "想去 ⭐",
+      "dates": "12/10,12/11,12/12,12/13",
+      "description": "傳統泰式木屋與庭園風格按摩；迎賓茶點具特色",
+      "hours": "Tripadvisor 顯示 10:00–23:00；部分公休日資訊待確認",
+      "price": "",
+      "address": "12/8 Sukhumvit Road, Soi Nakhon Rayong 18, Noen Phra, Rayong 21000",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=Ruan%20Thai%20Rayong%202495%EF%BC%88Thai%20House%20Massage%201952%EF%BC%89%20Rayong%20Thailand"
+    },
+    {
+      "area": "羅勇",
+      "category": "按摩 SPA",
       "name": "Bliss Spa Rayong",
-      "priority": "未設定",
+      "priority": "想去 ⭐",
       "dates": "12/10,12/11,12/12,12/13",
       "description": "精緻芳療、運動按摩、泰式按摩；有私人按摩空間",
       "hours": "官網每日 09:30–21:30",
@@ -679,7 +691,7 @@
       "area": "羅勇",
       "category": "美食餐廳",
       "name": "Laem Charoen Seafood Rayong",
-      "priority": "未設定",
+      "priority": "想去 ⭐",
       "dates": "12/10,12/11,12/12,12/13",
       "description": "品牌創始店；魚露炸鱸魚、三味蝦、蒸蟹；適合多人海鮮聚餐",
       "hours": "第三方資訊每日 10:00–21:30",
