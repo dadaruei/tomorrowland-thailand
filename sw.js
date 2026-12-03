@@ -1,5 +1,5 @@
-// Tomorrowland Thailand — offline shell v20
-const CACHE = 'tml-journey-offline-v20-wallet';
+// Tomorrowland Thailand — offline shell v35
+const CACHE = 'tml-journey-offline-v35-wallet';
 const APP_SHELL = ['./', './index.html', './tailwind.css', './cover-background.jpg', './cover-emblem.png', './data.json', './collection.json', './shopping.json', './tera_rex_bangkok_guide.html'];
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
