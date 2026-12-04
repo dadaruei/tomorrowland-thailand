@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "google-sheets",
-  "updated": "2026-12-04 13:00",
+  "updated": "2026-12-04 14:17",
   "items": [
     {
       "store": "Siam／Chit Lom／One Bangkok",
@@ -402,6 +402,26 @@
       "price": "",
       "status": "未購買",
       "url": ""
+    },
+    {
+      "store": "泰國美妝／藥妝通路",
+      "name": "WATAPO 臥佛牌草本按摩藥膏",
+      "description": "黃色草本按摩膏（Compound Phlai Oil Balm）",
+      "priority": "想買 ⭐",
+      "quantity": "",
+      "price": "截圖標示 ฿60–150；實價待確認",
+      "status": "未購買",
+      "url": "https://watapobrand.com/cn/"
+    },
+    {
+      "store": "Big C／超市通路",
+      "name": "BRUNO／BRONO 布朗尼脆片（Brownie Crisp）",
+      "description": "巧克力、摩卡、泰奶口味；包裝標示無麩質",
+      "priority": "想買 ⭐",
+      "quantity": "",
+      "price": "參考 ฿65／60g，待確認",
+      "status": "未購買",
+      "url": "https://www.bigc.co.th/en/product/brono-brownie-crisp-thai-tea-flavor-60-g.3791965"
     }
   ]
 }
