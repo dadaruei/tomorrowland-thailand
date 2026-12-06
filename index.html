@@ -1094,6 +1094,16 @@
     }
 
     function getExtraMapButtons(ev) {
+      if (/SuperRich/.test(ev.title || '') && /豪億/.test(ev.title || '')) {
+        return [
+          {label:'📍 綠色 SuperRich 總店',url:'https://www.google.com/maps/search/?api=1&query=SuperRich+Thailand+Headquarter+Rajdamri+1'},
+          {label:'💱 綠色 SuperRich 即時匯率',url:'https://www.superrichthailand.com/exchange.html'},
+          {label:'💱 橘色 SuperRich 即時匯率',url:'https://www.superrich1965.com/en/exchange-rate/'}
+        ];
+      }
+      if (/豪億與朋友.*專車/.test(ev.title || '')) {
+        return [{label:'📍 Akara Hotel Pattaya',url:'https://www.google.com/maps/search/?api=1&query=Akara+Hotel+Pattaya'}, ...(/BKK/.test(ev.title || '') ? [{label:'✈️ BKK 蘇凡納布機場',url:'https://www.google.com/maps/search/?api=1&query=Suvarnabhumi+Airport'}] : [])];
+      }
       if (/離開 First One 夜市/.test(ev.title || '')) {
         return [
           {label:'🚉 BTS Talat Phlu', url:'https://www.google.com/maps/search/?api=1&query=BTS+Talat+Phlu'},

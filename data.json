@@ -1,6 +1,6 @@
 {
   "title": "Tomorrowland Thailand 2026 | Our Journey",
-  "updated": "2026-12-06 15:59",
+  "updated": "2026-12-06 15:09",
   "timezone": "Asia/Bangkok",
   "days": [
     {
@@ -964,7 +964,7 @@
           "location": "Tek Heng Mee Krob Jeen Lee（符德興 / เต็กเฮง หมี่กรอบจีนหลี）",
           "note": "19:00 水舞結束後（約 19:15），六人分乘 2 台 Grab / 計程車（車程約 15–25 分鐘，經 Lat Ya Rd 與 Thoet Thai Rd，避開 BTS 站步行 1.3 公里趕不及打烊之時間風險）直奔 Talat Phlu 運河橋旁百年老字號「符德興」享用正式晚餐（預計 19:35–19:45 入座，此為預計抵達參考時間，非硬性期限）。必點招牌：Mee Krob 泰式百年宮廷酥脆米粉、酸辣冬蔭蝦湯、泰式中菜熱炒。表定營業至 21:00，不提前訂位，採現場候位，有營業且有座位就吃；如遇客滿、休息或無法入座，改吃楚龍炒粿條或周邊美食。",
           "type": "food",
-          "status": "verify",
+          "status": "free",
           "map_url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJrTSW6FuY4jARc2IhhsnMNQQ",
           "sub_tags": "featured_food",
           "card_summary": "19:15 水舞後分乘 2 台 Grab 直奔 Talat Phlu（預計 19:35–19:45 抵達，非硬性期限），享用符德興百年宮廷酥脆米粉；不提前訂位現場候位，備案楚龍炒粿條",
@@ -1076,7 +1076,7 @@
           "location": "朱拉隆功 / Banthat Thong 商圈 (บรรทัดทอง)",
           "note": "四人自民宿搭乘機車計程車直奔朱拉隆功／Banthat Thong 美食街區，自由探索在地人氣小吃晚餐。優先候選為 Jimjoom99 泰式陶鍋（จิ้มจุ่ม 99，營業至 02:00），備選為 Puponfai & Zapponfai 爆炒蟹肉海鮮（營業至 22:30），亦可彈性挑選周邊甜點小吃；免訂位、無固定時間限制。【主要安排】：晚餐後前往 Big C Supercenter Ratchadamri 採買伴手禮（營業時間待官方核實，不因採買壓縮晚餐時間）。【彈性備案】：若下午已先去 Big C Supercenter Ratchadamri 採買，晚上則專心享受朱拉隆功美食。",
           "type": "food",
-          "status": "verify",
+          "status": "free",
           "map_url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJK49-0Y-e4jAR9fH2YjQ8z08",
           "sub_tags": "featured_food",
           "card_summary": "民宿搭機車至朱拉隆功商圈吃小吃（Jimjoom99陶鍋優先）；【主要安排】晚餐後赴 Big C Supercenter Ratchadamri 採買不壓縮晚餐",
@@ -1382,6 +1382,17 @@
       "guests_summary": "2 人 (Tara & Rex)",
       "checkin": "2026-12-14 14:00:00",
       "checkout": "2026-12-15 12:00:00"
+    },
+    {
+      "period": "12/10 - 12/13 (3晚)",
+      "name": "Akara Hotel Pattaya",
+      "address": "777 Moo 5, Pattaya City, Bang Lamung District, Chon Buri 20150, Thailand",
+      "booking_status": "豪億組自行安排",
+      "host_status": "入住細節待確認",
+      "room_type": "房型待確認",
+      "guests_summary": "豪億與朋友（非正式團員）",
+      "checkin": "12/10（時間待確認）",
+      "checkout": "12/13 09:00 搭專車送機"
     }
   ],
   "crew_flights": [
@@ -1464,6 +1475,16 @@
       "inbound_info": "12/15 12:50 BKK ➔ 17:20 TPE",
       "duration": "7天6夜",
       "return_date": "2026-12-15"
+    },
+    {
+      "name": "豪億與朋友",
+      "origin": "台北 (TPE T1)",
+      "outbound_flight": "待確認",
+      "outbound_info": "12/9 10:05 TPE T1 ➔ 13:05 BKK（班機待確認）",
+      "inbound_flight": "CI832（訂車填報）",
+      "inbound_info": "12/13 14:05 BKK ➔ 18:40 TPE T1（CI832 訂車填報，電子機票待核對）",
+      "duration": "5天4夜 · 同行朋友",
+      "return_date": "2026-12-13"
     }
   ],
   "lineup": [
