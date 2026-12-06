@@ -1,6 +1,6 @@
 {
   "title": "Tomorrowland Thailand 2026 | Our Journey",
-  "updated": "2026-12-06 15:09",
+  "updated": "2026-12-06 15:59",
   "timezone": "Asia/Bangkok",
   "days": [
     {
@@ -272,18 +272,18 @@
         },
         {
           "time": "09:30",
-          "title": "豪億與朋友另搭專車前往芭達雅（待訂）",
+          "title": "豪億與朋友另搭專車前往芭達雅（已預訂）",
           "location": "Asok 民宿 → Akara Hotel Pattaya",
-          "note": "【豪億與朋友（非正式團員）】12/10 與大團09:15–09:30共同退房，另搭達睿協助預訂的專車前往 Akara Hotel Pattaya；建議09:30上車，時間暫定、尚未訂車，與八人羅勇包車分開。",
+          "note": "09:30 從 Asok 民宿搭獨立 KKday 專車前往 Akara Hotel Pattaya，與八人羅勇包車分開。",
           "type": "transport",
-          "status": "verify",
+          "status": "confirmed",
           "map_url": "https://www.google.com/maps/search/?api=1&query=Akara+Hotel+Pattaya",
           "sub_tags": "van",
-          "card_summary": "豪億組共同退房後另車赴Akara；尚未訂車",
+          "card_summary": "09:30 已預訂獨立專車前往 Akara",
           "local_name": "Akara Hotel Pattaya",
           "local_address": "777 Moo 5, Pattaya City, Bang Lamung District, Chon Buri 20150, Thailand",
           "contact_phone": "",
-          "booking_ref": "達睿協助預訂；尚未訂車"
+          "booking_ref": "已預訂"
         },
         {
           "time": "10:30–11:00",
@@ -683,18 +683,18 @@
       "events": [
         {
           "time": "09:00–11:05",
-          "title": "豪億與朋友退房搭專車前往 BKK（待訂）",
+          "title": "豪億與朋友退房搭專車前往 BKK（已預訂）",
           "location": "Akara Hotel Pattaya → BKK",
-          "note": "【豪億與朋友（非正式團員）】12/13 預計09:00從 Akara Hotel Pattaya 退房搭獨立專車前往 BKK，目標11:05前抵達機場；14:05 BKK 起飛、18:40 TPE T1 抵達（航班號碼待確認）。接送時間暫定，達睿協助訂車，尚未預訂；不影響八人羅勇行程。",
+          "note": "09:00 從 Akara Hotel Pattaya 搭獨立 KKday 專車前往 BKK，目標11:05前抵達；14:05起飛，航班填報 CI832，電子機票待核對。司機待分配。",
           "type": "transport",
-          "status": "verify",
+          "status": "confirmed",
           "map_url": "https://www.google.com/maps/search/?api=1&query=Akara+Hotel+Pattaya",
           "sub_tags": "van",
-          "card_summary": "09:00送機暫定；14:05 BKK班機；獨立專車",
+          "card_summary": "09:00 已預訂送機；14:05 BKK班機",
           "local_name": "Akara Hotel Pattaya",
           "local_address": "777 Moo 5, Pattaya City, Bang Lamung District, Chon Buri 20150, Thailand",
           "contact_phone": "",
-          "booking_ref": "達睿協助預訂；尚未訂車"
+          "booking_ref": "已預訂"
         },
         {
           "time": "09:30–11:00",
@@ -760,7 +760,7 @@
           "time": "14:05–18:40",
           "title": "豪億與朋友搭機返台（14:05 BKK）",
           "location": "BKK → TPE T1",
-          "note": "12/13 泰國時間14:05 BKK起飛，台灣時間18:40抵達TPE T1；班機號碼待確認，非正式團員。",
+          "note": "12/13 泰國時間14:05 BKK起飛，台灣時間18:40抵達TPE T1；訂車填報 CI832，電子機票尚待核對。非正式團員。",
           "type": "flight",
           "status": "confirmed",
           "map_url": "",
