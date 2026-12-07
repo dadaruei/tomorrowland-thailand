@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "google-sheets",
-  "updated": "2026-12-07 21:45",
+  "updated": "2026-12-07 22:28",
   "items": [
     {
       "area": "Asok／Phrom Phong",
@@ -196,6 +196,42 @@
       "map_url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJOfnpMfCf4jARhUqcb2KY7uw"
     },
     {
+      "area": "Asok／Phrom Phong",
+      "category": "特殊專賣／大麻",
+      "name": "Dizzy Sweetie 軍眩甜心",
+      "priority": "未設定",
+      "dates": "不限日期",
+      "description": "貼文提到店內交流；截圖顯示5.0（36則）；Sukhumvit 33/4 巷內大麻專賣店",
+      "hours": "每日 14:00–02:00（Google Maps 資訊）",
+      "price": "",
+      "address": "12/29 Sukhumvit 33/4 Alley, Khlong Tan Nuea, Watthana, Bangkok 10110（BTS Phrom Phong 商圈，Google Maps 登記為 DizzySweedtie 暈眩甜心）",
+      "map_url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJMQGCTSSf4jARid-AVf0JCGU"
+    },
+    {
+      "area": "Asok／Phrom Phong",
+      "category": "特殊專賣／大麻",
+      "name": "Weed Man BKK",
+      "priority": "未設定",
+      "dates": "不限日期",
+      "description": "彩色招牌大麻專賣店；截圖另有食用產品展示",
+      "hours": "每日 11:00–22:00（Google Maps 資訊，與招牌標示一致）",
+      "price": "截圖有產品價目，未核實",
+      "address": "25/6-7 Sukhumvit 26, Khlong Tan, Khlong Toei, Bangkok 10110（BTS Phrom Phong 商圈）",
+      "map_url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJocra4VOf4jARnfJXbY_MS3E"
+    },
+    {
+      "area": "Asok／Phrom Phong",
+      "category": "特殊專賣／大麻",
+      "name": "Weedzilla",
+      "priority": "未設定",
+      "dates": "不限日期",
+      "description": "彩繪門面大麻專賣店（Weedzilla Cannabis Dispensary）；截圖顯示商家評分5.0（390則）",
+      "hours": "每日 11:00–00:00（Google Maps 資訊，與截圖一致）",
+      "price": "",
+      "address": "2, 2/1-6 Sukhumvit 41 Alley, Klongton-Nue, Watthana, Bangkok 10110（BTS Phrom Phong 商圈，Weedzilla Cannabis Dispensary）",
+      "map_url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJ1zO4vc6f4jARPymcTVF7xCg"
+    },
+    {
       "area": "Thong Lo／Ekkamai",
       "category": "景點市集",
       "name": "Johnny Market",
@@ -316,6 +352,18 @@
       "map_url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJuylzLF6f4jARGDscDL9Kzb0"
     },
     {
+      "area": "Thong Lo／Ekkamai",
+      "category": "特殊專賣／大麻",
+      "name": "Heaven of Weed",
+      "priority": "未設定",
+      "dates": "不限日期",
+      "description": "Ekkamai 巷內粉紅設計風大麻專賣店；截圖展示花品、食用產品",
+      "hours": "週一至週二、週四 11:00–00:30；週五至週日 11:00–01:00；週三公休（weed.th 平台登記資訊；與名片 01:30 略有差異）",
+      "price": "截圖花品約฿550–650／克",
+      "address": "Soi Sukhumvit 63 (Ekkamai 21/22 一帶，近 TUBA Bar & Restaurant 後方，Khlong Tan Nuea, Watthana, Bangkok 10110)",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=Heaven+of+Weed+Ekkamai+Bangkok"
+    },
+    {
       "area": "Siam／Chit Lom",
       "category": "美食餐廳",
       "name": "Easy Buddy",
@@ -386,6 +434,30 @@
       "price": "免費",
       "address": "Lumphini Park 四號門內拉瑪六世國王銅像後方主舞台（近 MRT Si Lom 站 1 號出口步行約 1 分鐘；另棕櫚園與圖書館對面亦有場次）",
       "map_url": "https://www.google.com/maps/search/?api=1&query=Lumphini+Park+Bangkok"
+    },
+    {
+      "area": "Siam／Chit Lom",
+      "category": "逛街伴手禮",
+      "name": "ASAP 選物店",
+      "priority": "必去 🔥",
+      "dates": "12/15",
+      "description": "曼谷人氣多品牌潮流選物店，集結泰國本地設計師品牌、街頭服飾、鞋包與香氛配件",
+      "hours": "Siam Square 商圈一般約 11:00–21:00（官網 asapofficial.com 未單獨公告時段，建議出發前看官方 IG）",
+      "price": "",
+      "address": "Siam Square Soi 3, Pathum Wan, Bangkok 10330（BTS Siam 站商圈，ASAP.BKK）",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=ASAP+Bangkok+Siam"
+    },
+    {
+      "area": "Siam／Chit Lom",
+      "category": "逛街伴手禮",
+      "name": "CentralWorld 客製化名字鑰匙圈攤（Tom & Bee 待核對）",
+      "priority": "未設定",
+      "dates": "12/15",
+      "description": "手作客製化姓名鑰匙圈與項鍊；截圖看板顯示 80 泰銖",
+      "hours": "截圖看板似顯示每日開攤，細節待確認（無固定商場櫃位營業時間）",
+      "price": "截圖看板 ฿80（品項待確認）",
+      "address": "CentralWorld 周邊街邊／店門口（Ratchadamri Rd, Pathum Wan, Bangkok 10330，非館內固定櫃位）",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=Tom%20and%20Bee%20custom%20name%20keychain%20CentralWorld%20Bangkok"
     },
     {
       "area": "朱拉隆功／Banthat Thong",
@@ -518,6 +590,18 @@
       "price": "",
       "address": "880 Song Wat Rd（Kodangs Songwat 旗艦店內 Flashback 機台）及 1198 Song Wat Rd, Samphanthawong, Bangkok 10100（嵩越路）",
       "map_url": "https://www.google.com/maps/search/?api=1&query=Song%20Wat%20photo%20booth%20Bangkok"
+    },
+    {
+      "area": "Silom／Bang Rak",
+      "category": "美食餐廳",
+      "name": "Tumkratoei Sagate",
+      "priority": "未設定",
+      "dates": "不限日期",
+      "description": "泰國東北料理（Isan 菜系）；烤肉、青木瓜沙拉、涼拌菜等",
+      "hours": "Silom 店每日 11:00–00:00（Google Maps 資訊）",
+      "price": "",
+      "address": "2 Si Lom Rd, Suriya Wong, Bang Rak, Bangkok 10500（Silom 分店；另與影片標示「商場2F」之百貨分店待比對）",
+      "map_url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJVQXyOyCf4jARgD6Equg5_9M"
     },
     {
       "area": "Silom／Bang Rak",
@@ -662,6 +746,66 @@
       "price": "",
       "address": "559 Soi Thale Bangkok, Bang Kapi, Huai Khwang, Bangkok 10310（RCA 一帶）",
       "map_url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJnSASQQef4jARcpLU7fFqW5U"
+    },
+    {
+      "area": "Thong Lo／Ekkamai",
+      "category": "美食餐廳",
+      "name": "Jum Mhor Din（จุ่มหม้อดินเอกมัย10）",
+      "priority": "未設定",
+      "dates": "不限日期",
+      "description": "影片推薦泰北瓦罐小火鍋；菜單、口味與價格待查證",
+      "hours": "截圖顯示營業至 00:00；完整營業日待查",
+      "price": "",
+      "address": "86/2 Ekkamai 10 Alley, Khlong Tan Nuea, Watthana, Bangkok 10110, Thailand",
+      "map_url": "https://maps.app.goo.gl/ePZreQ5387pmLEmi9"
+    },
+    {
+      "area": "曼谷舊城區",
+      "category": "咖啡甜點",
+      "name": "คุณยงค์ทองม้วนสด ทองม้วนกรอบ（班蘭葉椰香蛋捲）",
+      "priority": "未設定",
+      "dates": "不限日期",
+      "description": "泰式新鮮椰肉軟蛋捲、雙層酥脆蛋捲；班蘭葉與椰奶香",
+      "hours": "網路資料 09:00–16:30；當日需確認",
+      "price": "網路參考 ฿100 以下",
+      "address": "115 Tri Phet Road, Wang Burapha Phirom, Phra Nakhon, Bangkok 10200, Thailand（7-Eleven 前）",
+      "map_url": "https://maps.app.goo.gl/UJzEifhwG8CNCaQt8"
+    },
+    {
+      "area": "朱拉隆功／Banthat Thong",
+      "category": "美食餐廳",
+      "name": "Tira — Banthat Thong",
+      "priority": "未設定",
+      "dates": "12/15",
+      "description": "蒜香蝦仁煎蛋飯（ข้าวไข่เบียดกุ้ง）；另有陶鍋飯、豬肉餡麻糬湯",
+      "hours": "網路資料每日 12:00–23:00；出發前確認",
+      "price": "",
+      "address": "Banthat Thong／Chula Soi 18, Bangkok, Thailand（詳細門牌待確認）",
+      "map_url": "https://maps.app.goo.gl/r2AXTcy7ro1KGrKq7"
+    },
+    {
+      "area": "曼谷其他區域",
+      "category": "咖啡甜點",
+      "name": "Kya Jew（ขยาจิ๋ว）",
+      "priority": "未設定",
+      "dates": "12/16,12/17",
+      "description": "迷你斑蘭椰奶卡士達麵包；貼文稱20顆",
+      "hours": "貼文稱每日 09:30–18:00；待查",
+      "price": "貼文稱外送折扣後 NT$115（非泰銖）",
+      "address": "111 Inthamara 12 Alley, Samsen Nai, Phaya Thai, Bangkok",
+      "map_url": "https://maps.app.goo.gl/sXVLNE6DRP2vysDS6"
+    },
+    {
+      "area": "中國城／Song Wat／Talat Noi",
+      "category": "購物伴手禮",
+      "name": "Fingers Crossed（@fingerscrossed.th）",
+      "priority": "未設定",
+      "dates": "12/16,12/17",
+      "description": "粉紅色店面；泰式糖果、零食與紀念品",
+      "hours": "截圖店面標示每日 10:00–18:00；待查",
+      "price": "",
+      "address": "Song Wat Road, Bangkok；詳細門牌待查",
+      "map_url": "https://maps.app.goo.gl/n1VgViCCaUp6Y6b26"
     },
     {
       "area": "羅勇",
@@ -818,6 +962,54 @@
       "price": "",
       "address": "Canvas Ploenchit Building, Unit 601, 546 Phloen Chit Rd, Bangkok 10330",
       "map_url": "https://www.google.com/maps/search/?api=1&query=Stolen+Stores+Canvas+Ploenchit+Bangkok"
+    },
+    {
+      "area": "中國城／Song Wat／Talat Noi",
+      "category": "咖啡甜點",
+      "name": "LOCAL BOYS COFFEE CO. SONG WAT",
+      "priority": "順路可去 👍",
+      "dates": "12/16,12/17",
+      "description": "宋瓦路咖啡店；影片展示罐裝咖啡、店內吧台",
+      "hours": "待確認",
+      "price": "",
+      "address": "Song Wat Road, Bangkok（門牌待核實）",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=LOCAL%20BOYS%20COFFEE%20CO%20SONG%20WAT%20Bangkok"
+    },
+    {
+      "area": "中國城／Song Wat／Talat Noi",
+      "category": "咖啡甜點",
+      "name": "FV（เอฟ วี）",
+      "priority": "順路可去 👍",
+      "dates": "12/16,12/17",
+      "description": "宋瓦路泰式甜點與飲品店；影片介紹泰式小點心",
+      "hours": "待確認",
+      "price": "影片地圖卡 ฿1–200",
+      "address": "Song Wat Road, Bangkok（門牌待核實）",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=FV%20cafe%20Song%20Wat%20Bangkok"
+    },
+    {
+      "area": "中國城／Song Wat／Talat Noi",
+      "category": "購物伴手禮",
+      "name": "JOURNAL X Bloc B – Songwat",
+      "priority": "順路可去 👍",
+      "dates": "12/16,12/17",
+      "description": "泰國香氛及鞋履選物店；影片展示店內陳列",
+      "hours": "待確認",
+      "price": "",
+      "address": "Song Wat Road, Bangkok（門牌待核實）",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=JOURNAL%20X%20Bloc%20B%20Songwat%20Bangkok"
+    },
+    {
+      "area": "中國城／Song Wat／Talat Noi",
+      "category": "購物伴手禮",
+      "name": "湯匙戒指手作小攤（JOURNAL 附近）",
+      "priority": "順路可去 👍",
+      "dates": "12/16,12/17",
+      "description": "影片展示師傅現場製作金屬戒指；適合散步順路找",
+      "hours": "攤販出攤時間待確認",
+      "price": "",
+      "address": "影片稱 JOURNAL 隔壁巷口；無確切地址",
+      "map_url": ""
     },
     {
       "area": "曼谷其他區域",
