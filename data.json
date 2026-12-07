@@ -1,6 +1,6 @@
 {
   "title": "Tomorrowland Thailand 2026 | Our Journey",
-  "updated": "2026-12-07 15:12",
+  "updated": "2026-12-07 16:40",
   "timezone": "Asia/Bangkok",
   "days": [
     {
@@ -884,25 +884,25 @@
           "booking_ref": ""
         },
         {
-          "time": "08:00–12:00",
+          "time": "07:30–11:30",
           "title": "飯店早餐退房 ＆ VIP專車直奔曼谷",
           "location": "羅勇 ➔ 曼谷 (經國道7號公路)",
-          "note": "08:00–09:00 飯店早餐、整理行李並退房；09:00 從 Holiday Inn Express Rayong VIP 包車出發直奔曼谷（車程約 2.5–3 小時）。約 12:00 抵達曼谷 83 Siam Fandee Cafe 寄放行李後，司機繼續載六人前往鄭王廟附近午餐，午餐後送往 OK Shop 泰服店（確保 14:00 準時抵達），六人下車後司機即結束當日服務。",
+          "note": "07:30–08:30 飯店早餐、整理行李並退房；08:30 從 Holiday Inn Express Rayong VIP 包車出發直奔曼谷（車程約 2.5–3 小時）。約 11:30 抵達曼谷 83 Siam Fandee Cafe 寄放行李後，司機繼續載六人前往鄭王廟附近午餐，午餐後送往 OK Shop 泰服店（確保 14:00 準時抵達），六人下車後司機即結束當日服務。",
           "type": "transport",
           "status": "confirmed",
           "map_url": "https://www.google.com/maps/search/?api=1&query=83%20Sap%20Road%2C%20Bang%20Rak%2C%20Bangkok%2010500%2C%20Thailand",
           "sub_tags": "van",
-          "card_summary": "08:00 退房，09:00 VIP 包車出發 ➔ 12:00 抵曼谷寄放行李 ➔ 載至鄭王廟午餐 ➔ 送抵 OK Shop 下車後司機結束服務",
+          "card_summary": "07:30–08:30 早餐、整理行李及退房，08:30 VIP 包車出發 ➔ 11:30 抵曼谷寄放行李 ➔ 載至鄭王廟午餐 ➔ 送抵 OK Shop 下車後司機結束服務",
           "local_name": "VIP 豪華廂型車 (8人座)",
           "local_address": "羅勇 ➔ 曼谷 (經國道7號公路)",
           "contact_phone": "",
           "booking_ref": "已預約包車"
         },
         {
-          "time": "12:00–12:30",
+          "time": "11:30–12:00",
           "title": "抵達曼谷 83 Siam Fandee Cafe 寄放行李",
           "location": "83 Siam Fandee Cafe / 83 Siamfandee Suites",
-          "note": "約 12:00 抵達曼谷，先到 83 Siam Fandee Cafe 寄放行李（房東已確認可寄放；83 Siamfandee Suites 是否可提前入住待確認）。4 人當晚入住 83 Siamfandee Suites，2 人入住 Every Surawong（聖雯、中偉已於清晨搭乘長榮 BR62 提早返台）。行李寄放妥當後，司機繼續載六人前往鄭王廟附近享用午餐。",
+          "note": "約 11:30 抵達曼谷，先到 83 Siam Fandee Cafe 寄放行李（房東已確認可寄放；83 Siamfandee Suites 是否可提前入住待確認）。4 人當晚入住 83 Siamfandee Suites，2 人入住 Every Surawong（聖雯、中偉已於清晨搭乘長榮 BR62 提早返台）。行李寄放妥當後，司機繼續載六人前往鄭王廟附近享用午餐。",
           "type": "accommodation",
           "status": "confirmed",
           "map_url": "https://www.google.com/maps/search/?api=1&query=83%20Sap%20Road%2C%20Bang%20Rak%2C%20Bangkok%2010500%2C%20Thailand",
@@ -914,10 +914,10 @@
           "booking_ref": "行李寄放已確認"
         },
         {
-          "time": "12:30–13:30",
+          "time": "12:00–13:30",
           "title": "鄭王廟周邊午餐候選（船麵或泰式炒河粉）",
           "location": "Ayutthaya Boat Noodle 或 PadThai Wangdoem",
-          "note": "司機自 83 Siam Fandee Cafe 繼續載六人前往鄭王廟附近享用午餐（約 12:30–13:30），候選：① Ayutthaya Boat Noodle 船麵 / ② PadThai Wangdoem 泰式炒河粉（兩間均未訂位，當天依六人意願與路況二選一）。午餐後由司機送六人前往 OK Shop 泰服店附近，確保 14:00 準時抵達。",
+          "note": "司機自 83 Siam Fandee Cafe 繼續載六人前往鄭王廟附近享用午餐（約 12:00–13:30），候選：① Ayutthaya Boat Noodle 船麵 / ② PadThai Wangdoem 泰式炒河粉（兩間均未訂位，當天依六人意願與路況二選一）。午餐後由司機送六人前往 OK Shop 泰服店附近，確保 14:00 準時抵達。",
           "type": "food",
           "status": "verify",
           "map_url": "",
