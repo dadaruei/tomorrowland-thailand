@@ -1,5 +1,17 @@
 [
   {
+    "store": "Siam／Chit Lom／One Bangkok",
+    "name": "迷你調味料吊飾",
+    "image_url": "https://down-th.img.susercontent.com/file/918cd2042d97000c1990ca1bc44d1374",
+    "image_note": "Nguan Soon 調味瓶吊飾參考，原架式組合待確認"
+  },
+  {
+    "store": "Silom／Sathon",
+    "name": "Nang Led Silom Soi 7（ร้านนางเล็ด สีลมซอย7）",
+    "image_url": "https://down-th.img.susercontent.com/file/th-11134207-7qul3-lh25rlu903e0fb",
+    "image_note": "原店攤位參考"
+  },
+  {
     "store": "7-11／Big C 通路",
     "name": "Clorets 西瓜涼糖",
     "image_url": "https://o2o-static.lotuss.com/products/86593/75548177.jpg"
@@ -15,6 +27,23 @@
     "image_url": "https://shopping.c.yimg.jp/lib/ec-tokoplus/185200200_main03.jpg"
   },
   {
+    "store": "7-11／Big C 通路",
+    "name": "NSL Selection Ham Wrapped with Cheese",
+    "image_url": "https://img.salehere.co.th/p/1200x0/2025/12/30/19balwslw1f9.jpg"
+  },
+  {
+    "store": "7-11／Big C 通路",
+    "name": "杜拜巧克力Q餅",
+    "image_url": "https://cms.dmpcdn.com/ecommerce/2026/03/06/ea07e9e0-1919-11f1-b113-b7cc01640887_webp_original.webp",
+    "image_note": "可能款式，原品牌待確認"
+  },
+  {
+    "store": "7-11／Big C 通路",
+    "name": "泰式奶茶（Thai Milk Tea）",
+    "image_url": "https://st-th-1.byteark.com/assets.punpro.com/contents/i7986/87146076_3083002508402748_3656786622407507968_n.jpg",
+    "image_note": "左側7 Select 瓶裝泰奶參考，原品牌未確認"
+  },
+  {
     "store": "Big C／超市通路",
     "name": "Nautilus Tuna Spread with Crackers — Classic",
     "image_url": "https://www.chefsneed.com/cdn/shop/files/imgi_8_8850229100553_1-20250506111238.jpg?v=1759564817&width=600"
@@ -25,8 +54,152 @@
     "image_url": "https://down-th.img.susercontent.com/file/sg-11134201-823ro-mp7hs2njpjwg14"
   },
   {
+    "store": "Big C／超市通路",
+    "name": "KUNNA Crispy Thai Coconut／Durian（椰子脆片／榴槤脆片）",
+    "image_url": "https://imgs.sialchina.cn/exhibitor/image/20260211/52abc58e07f9a4a86db345278bbf759a698c0707166db.jpg",
+    "image_note": "系列包裝參考"
+  },
+  {
+    "store": "Big C／超市通路",
+    "name": "泰式米餅／Rice Crackers（黃色標籤袋裝，品牌待辨識）",
+    "image_url": "https://st.bigc-cs.com/cdn-cgi/image/format%3Dwebp%2Cquality%3D90/public/media/catalog/product/38/88/8859511888438/8859511888438_1-20240808125603-.jpg",
+    "image_note": "Big C 同促銷組合，品牌待核對"
+  },
+  {
+    "store": "7-11／Big C 通路",
+    "name": "小老闆海苔（Tao Kae Noi，綠色包裝）",
+    "image_url": "https://asianpantry.com.au/cdn/shop/files/8ade4c5e27a68f0d4d3ae3dc22f1b87f.webp?v=1766101483&width=1214",
+    "image_note": "綠色原味款，口味待核對"
+  },
+  {
+    "store": "7-Eleven 通路",
+    "name": "บีทาเก้น Betagen Kombucha",
+    "image_url": "https://o2o-static.lotuss.com/products/91129/51778931.jpg"
+  },
+  {
+    "store": "7-Eleven 通路",
+    "name": "meiji 綠色瓶裝飲品",
+    "image_url": "https://st.bigc-cs.com/cdn-cgi/image/format%3Dwebp%2Cquality%3D90/public/media/catalog/product/00/88/8850329106400/8850329106400_0-20260402172623-.jpg",
+    "image_note": "日本哈蜜瓜牛奶參考，規格待核對"
+  },
+  {
+    "store": "7-Eleven 通路",
+    "name": "虎牌泰式茶飲（品牌待確認）",
+    "image_url": "https://dimg04.c-ctrip.com/images/1mf0b12000hb928fq55C2_W_640_0_Q90.jpg?proc=autoorient",
+    "image_note": "Payak 虎牌，請核對瓶身"
+  },
+  {
+    "store": "7-Eleven 通路",
+    "name": "Laemthong 斑蘭味切片吐司",
+    "image_url": "https://cms.dmpcdn.com/ugcarticle/2022/05/27/31729bc0-dd66-11ec-bb9f-4df86c6c90e1_original.jpeg",
+    "image_note": "Le Pain 斑蘭吐司外觀參考，並非已確認的 Laemthong 品牌"
+  },
+  {
+    "store": "7-Eleven 通路",
+    "name": "Mahanakhon 斑蘭嫩椰子小糕點",
+    "image_url": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kuri_chan/20230623/20230623123624.jpg",
+    "image_note": "六入斑蘭椰子糕外觀參考"
+  },
+  {
+    "store": "Big C／超市通路",
+    "name": "Big C Mystery Bag 限定購物袋",
+    "image_url": "https://st.bigc-cs.com/cdn-cgi/image/format%3Dwebp%2Cquality%3D90/public/media/catalog/product/40/69/6978687020540/6978687020540_1-20260626175610-.jpg",
+    "image_note": "Big C 風景購物袋示例，限定款未確認"
+  },
+  {
+    "store": "Big C／超市通路",
+    "name": "Carada 魷魚風味餅乾",
+    "image_url": "https://down-th.img.susercontent.com/file/sg-11134201-23020-b0yw0xwx42mv7b"
+  },
+  {
+    "store": "Big C／超市通路",
+    "name": "Big Bag 泰式圈圈零食（原味／鮮味）",
+    "image_url": "https://st.bigc-cs.com/cdn-cgi/image/format%3Dwebp%2Cquality%3D90/public/media/catalog/product/47/88/8855120002647/8855120002647_1-20260617164301-.jpg",
+    "image_note": "PR 綠紅袋番茄口味，請核對"
+  },
+  {
+    "store": "Big C／超市通路",
+    "name": "Chocolate Covered Potato Chips 巧克力包覆洋芋片",
+    "image_url": "https://down-th.img.susercontent.com/file/1075f6d7af39330987186ab070ab3b6c",
+    "image_note": "可能為 Tasto Signature，品牌待確認"
+  },
+  {
+    "store": "MUJI 泰國門市",
+    "name": "MUJI Wheat Snack Sour Cream & Onion Flavor 酸奶油洋蔥味穀物脆片",
+    "image_url": "https://stat.ameba.jp/user_images/20260119/11/its-just-me/79/5e/j/o1080144015742432964.jpg",
+    "image_note": "泰國限定貨架：右側下方兩層有酸奶油洋蔥款"
+  },
+  {
+    "store": "MUJI 泰國門市",
+    "name": "MUJI Long Bean Snack Sweet Chilli Sauce Flavor 甜辣長豆脆片",
+    "image_url": "https://stat.ameba.jp/user_images/20260119/11/its-just-me/79/5e/j/o1080144015742432964.jpg",
+    "image_note": "貨架右側第3層甜辣綠豆款，長豆品名待核對"
+  },
+  {
+    "store": "MUJI 泰國門市",
+    "name": "MUJI Coconut Snack Cocoa 可可椰子脆片",
+    "image_url": "https://stat.ameba.jp/user_images/20260119/11/its-just-me/87/4b/j/o1080144015742432977.jpg",
+    "image_note": "貨架同含原味與可可款，請核對口味"
+  },
+  {
+    "store": "MUJI 泰國門市",
+    "name": "MUJI Coconut Roll with Milk Chocolate 牛奶巧克力椰子捲",
+    "image_url": "https://assets.st-note.com/production/uploads/images/262638707/picture_pc_6f6b0c36e0b68011b1a77646480adad6.jpg",
+    "image_note": "貨架有牛奶巧克力與抹茶兩款"
+  },
+  {
+    "store": "MUJI 泰國門市",
+    "name": "MUJI Coconut Snack 原味椰子脆片",
+    "image_url": "https://stat.ameba.jp/user_images/20260119/11/its-just-me/87/4b/j/o1080144015742432977.jpg",
+    "image_note": "貨架同含原味與可可款，請核對口味"
+  },
+  {
+    "store": "Big C／超市通路",
+    "name": "MALI 榴槤味椰香煉奶",
+    "image_url": "https://o2o-static.lotuss.com/products/86587/75647377.jpg"
+  },
+  {
+    "store": "泰國美妝／藥妝通路",
+    "name": "Garnier Bright Complete Vitamin C 洗面乳",
+    "image_url": "https://media.allonline.7eleven.co.th/pdzoom/357466-all-member-24022026.jpg",
+    "image_note": "同系列商品，銀色包裝未確認"
+  },
+  {
+    "store": "泰國美妝／藥妝通路",
+    "name": "Garnier Men TurboBright 男士面膜",
+    "image_url": "https://s3.konvy.com/static/team/2023/0705/16885286352478.jpg"
+  },
+  {
+    "store": "Platinum Pop／待確認通路",
+    "name": "Frozen Collagen Plus+ 2 in 1 Whitening",
+    "image_url": "https://down-my.img.susercontent.com/file/my-11134207-820lb-mjnsmfpisgec82",
+    "image_note": "同系列外觀，規格待確認；不代表功效已證實"
+  },
+  {
+    "store": "Platinum Pop／待確認通路",
+    "name": "Frozen Perfect Cover Tone Up Body Cream",
+    "image_url": "https://frozenthailand.com/images/products/frozen-tone-up-body-cream/1.webp?v=1793079882",
+    "image_note": "官方藍色款包裝，黃色款請另行核對"
+  },
+  {
+    "store": "7-Eleven／Big C 通路（待確認）",
+    "name": "Clorets 葡萄無糖薄荷涼糖",
+    "image_url": "https://cdn-optimized.imweb.me/upload/S201811025bdbbe4117345/e9f183b0b7eed.jpg?w=750"
+  },
+  {
     "store": "Big C／超市通路（待確認）",
     "name": "Monori 酥脆蝦頰餅",
     "image_url": "https://delifreshasia.com/cdn/shop/files/5_62e5e4be-1399-4581-b165-bd2484adb974.png?v=1744963018"
+  },
+  {
+    "store": "泰國美妝／藥妝通路",
+    "name": "WATAPO 臥佛牌草本按摩藥膏",
+    "image_url": "https://www.thaimedicos.com/media/catalog/product/cache/2/image/9df78eab33525d08d6e5fb8d27136e95/w/a/watapo-phlai-balm-100g.jpg"
+  },
+  {
+    "store": "Big C／超市通路",
+    "name": "BRUNO／BRONO 布朗尼脆片（Brownie Crisp）",
+    "image_url": "https://www.millionfoods.com/images/products/bruno/thaitea.webp",
+    "image_note": "泰奶口味包裝參考"
   }
 ]
