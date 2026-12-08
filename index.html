@@ -490,6 +490,14 @@
     #itinerary-list p, #itinerary-list h3, #itinerary-list a,
     #hotels-grid, #crew-flights-grid, #van-grid, #dining-grid,
     #collection-grid, #shopping-grid { min-width: 0; max-width: 100%; overflow-wrap: anywhere; }
+    .shopping-photo { visibility:hidden; display:block; float:left; width:92px; margin:0 12px 8px 0; padding:0; border:1px solid rgba(251,191,36,.22); border-radius:12px; background:#fff; overflow:hidden; cursor:zoom-in; }
+    .shopping-photo.ready { visibility:visible; }
+    .shopping-photo img { display:block; width:100%; height:92px; object-fit:contain; }
+    #shopping-grid article { display:flow-root; min-width:0; }
+    #shopping-photo-dialog { max-width:min(92vw,640px); max-height:90vh; padding:16px; background:#111827; color:#fff; border:1px solid rgba(251,191,36,.4); border-radius:16px; }
+    #shopping-photo-dialog::backdrop { background:rgba(0,0,0,.8); }
+    #shopping-photo-dialog img { display:block; max-width:100%; max-height:70vh; object-fit:contain; margin:12px auto 0; border-radius:8px; background:white; }
+
     #itinerary-list a, #itinerary-list button { white-space: normal; max-width: 100%; }
   </style>
 <style>
@@ -1966,6 +1974,8 @@
     renderCollections();
 
     let shoppingItems=[];
+    let shoppingImageFallback=new Map();
+    const shoppingImageKey=x=>JSON.stringify([String(x.store||'').trim(),String(x.name||'').trim()]);
     const shoppingFilters={search:document.getElementById('shopping-search'),store:document.getElementById('shopping-store'),priority:document.getElementById('shopping-priority'),status:document.getElementById('shopping-status')};
     function populateShoppingFilter(key,items){
       const el=shoppingFilters[key];
@@ -1973,6 +1983,33 @@
         const opt=document.createElement('option');opt.value=v;opt.textContent=v;el.appendChild(opt);
       });
     }
+    function shoppingPhoto(x) {
+      let url;
+      try { url=new URL(String((Object.prototype.hasOwnProperty.call(x,'image_url')?x.image_url:shoppingImageFallback.get(shoppingImageKey(x)))||'')); } catch (_) { return ''; }
+      if(url.protocol!=='https:' || url.username || url.password) return '';
+      return '<button type="button" class="shopping-photo" aria-label="放大商品照片"><img loading="lazy" decoding="async" referrerpolicy="no-referrer" alt="'+escapeHtml(x.name||'商品照片')+'" src="'+escapeHtml(url.href)+'"></button>';
+    }
+    const photoDialog=document.createElement('dialog');
+    photoDialog.id='shopping-photo-dialog';
+    photoDialog.innerHTML='<form method="dialog"><button type="submit" class="text-amber-200 font-bold">✕ 關閉</button></form><img alt="" referrerpolicy="no-referrer">';
+    document.body.appendChild(photoDialog);
+    const photoGrid=document.getElementById('shopping-grid');
+    photoGrid.addEventListener('load',e=>{
+      if(e.target.matches('.shopping-photo img'))e.target.parentElement.classList.add('ready');
+    },true);
+    photoGrid.addEventListener('error',e=>{
+      if(e.target.matches('.shopping-photo img'))e.target.parentElement.remove();
+    },true);
+    photoGrid.addEventListener('click',e=>{
+      const btn=e.target.closest('.shopping-photo');
+      if(!btn)return;
+      const img=btn.querySelector('img');
+      if(typeof photoDialog.showModal!=='function'){window.open(img.src,'_blank','noopener,noreferrer');return;}
+      const large=photoDialog.querySelector('img');
+      large.src=img.src;large.alt=img.alt;photoDialog.showModal();
+    });
+    photoDialog.addEventListener('click',e=>{if(e.target===photoDialog)photoDialog.close();});
+    photoDialog.addEventListener('close',()=>photoDialog.querySelector('img').removeAttribute('src'));
     function renderShopping(){
       const q=shoppingFilters.search.value.trim().toLocaleLowerCase();
       const filtered=shoppingItems.filter(x=>{
@@ -1983,6 +2020,7 @@
       });
       document.getElementById('shopping-count').textContent='顯示 '+filtered.length+' / '+shoppingItems.length+' 筆購物項目';
       document.getElementById('shopping-grid').innerHTML=filtered.map(x=>'<article class="rounded-2xl border border-amber-400/20 bg-white/[0.035] p-4">'+
+        shoppingPhoto(x)+
         '<div class="flex justify-between gap-2"><h3 class="font-bold text-white">'+escapeHtml(x.name||'')+'</h3><span class="text-xs text-amber-300 shrink-0">'+escapeHtml(x.priority||'')+'</span></div>'+
         '<p class="text-xs text-slate-400 mt-2">📍 '+escapeHtml(x.store||'')+'</p>'+
         '<p class="text-sm text-slate-300 mt-2">'+escapeHtml(x.description||'')+'</p>'+
@@ -1998,6 +2036,14 @@
         if(!res.ok) throw Error('HTTP '+res.status);
         const data=await res.json();
         if(!Array.isArray(data.items)) throw Error('購物資料格式錯誤');
+        // Keep trial photos separate from the generated shopping.json until the sheet feed includes image_url.
+        try {
+          const imagesRes=await fetch('./shopping-images.json',{cache:'no-store'});
+          if(imagesRes.ok){
+            const images=await imagesRes.json();
+            if(Array.isArray(images))shoppingImageFallback=new Map(images.map(x=>[shoppingImageKey(x),x.image_url]));
+          }
+        }catch(_){}
         shoppingItems=data.items;
         ['store','priority','status'].forEach(key=>populateShoppingFilter(key,shoppingItems));
         renderShopping();

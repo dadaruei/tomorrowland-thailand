@@ -1,11 +1,11 @@
 // Tomorrowland Thailand — offline shell v36
-const CACHE = 'tml-journey-offline-v36-itinerary-wallet';
-const APP_SHELL = ['./', './index.html', './tailwind.css', './cover-background.jpg', './cover-emblem.png', './data.json', './collection.json', './shopping.json', './tera_rex_bangkok_guide.html'];
+const CACHE = 'tml-journey-offline-v36-shopping-photo';
+const APP_SHELL = ['./', './index.html', './tailwind.css', './cover-background.jpg', './cover-emblem.png', './data.json', './collection.json', './shopping.json', './shopping-images.json', './tera_rex_bangkok_guide.html'];
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
     const cache = await caches.open(CACHE);
     await cache.addAll(['./index.html', './tailwind.css', './cover-background.jpg', './cover-emblem.png']);
-    await Promise.allSettled(['./', './data.json', './collection.json', './shopping.json', './tera_rex_bangkok_guide.html'].map(url => cache.add(url)));
+    await Promise.allSettled(['./', './data.json', './collection.json', './shopping.json', './shopping-images.json', './tera_rex_bangkok_guide.html'].map(url => cache.add(url)));
     await self.skipWaiting();
   })());
 });
