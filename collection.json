@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "google-sheets",
-  "updated": "2026-12-08 13:04",
+  "updated": "2026-12-08 20:55",
   "items": [
     {
       "area": "Asok／Phrom Phong",
@@ -72,7 +72,7 @@
       "description": "網友特別推薦的高評價平價按摩店；Google Maps 顯示 4.8 分（逾 5,200 則評論）",
       "hours": "每日 10:00–00:00（Google Maps 資訊）",
       "price": "",
-      "address": "16, 25-26 Sukhumvit 19 Alley, Khlong Toei, Watthana, Bangkok 10110（Asok 站旁，12/9 民宿同巷內）",
+      "address": "16, 25-26 Sukhumvit 19 Alley, Khlong Toei, Watthana, Bangkok 10110（Asok 站旁）",
       "map_url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJe-yMw8-Iuk0RVkPFQY3eCz4"
     },
     {
