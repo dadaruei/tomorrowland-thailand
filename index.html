@@ -1496,9 +1496,9 @@
     function buildStayMapUrl(h) {
       const name = String(h.name || '').trim();
       const addr = String(h.address || '').trim();
-      // Normalize 12/09 Asoke & 12/14 Siamfandee Suites street addresses for accurate Google Maps pinpointing
-      if (/Bangkok Family trip BTS Asoke/i.test(name) || /Sukhumvit 19 Alley/i.test(addr)) {
-        return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('13 Sukhumvit 19 Alley, Lane 2, Bangkok 10110');
+      // Use the host-confirmed 12/09 Ekkamai location.
+      if (/House 10-5 Ekkamai2/i.test(name) || /10\/5 Ekkamai 2 Alley/i.test(addr)) {
+        return 'https://maps.app.goo.gl/yJm63ns3ANj8nheT8';
       }
       if (/83 Siamfandee Suites/i.test(name) || /83 Sap Road/i.test(addr)) {
         return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('83 Siamfandee Suites 83 Sap Road, Bang Rak, Bangkok 10500');

@@ -1,5 +1,5 @@
-// Tomorrowland Thailand — offline shell v37
-const CACHE = 'tml-journey-offline-v37-shopping-photo';
+// Tomorrowland Thailand — offline shell v38
+const CACHE = 'tml-journey-offline-v38-ekkamai';
 const APP_SHELL = ['./', './index.html', './tailwind.css', './cover-background.jpg', './cover-emblem.png', './data.json', './collection.json', './shopping.json', './shopping-images.json', './tera_rex_bangkok_guide.html'];
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
