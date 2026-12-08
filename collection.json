@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "google-sheets",
-  "updated": "2026-12-09 05:57",
+  "updated": "2026-12-09 06:58",
   "items": [
     {
       "area": "Asok／Phrom Phong",
@@ -681,9 +681,9 @@
       "name": "โรตีสายไหม บังเอิญอร่อย（Bang Earn Aroi）",
       "priority": "想去 ⭐",
       "dates": "不限日期",
-      "description": "現做泰式糖絲捲餅 Roti Sai Mai（大城府名產糖絲搭配現烙薄餅皮）",
+      "description": "現做斑蘭糖絲捲餅 Roti Sai Mai；小份、大份、1公斤組合，可 Grab／LINE MAN 外送",
       "hours": "每日 24 小時營業（Google Maps 資訊，與貼文一致）",
-      "price": "",
+      "price": "小份 ฿55、大份 ฿80、1公斤 ฿160（Wongnai／LINE MAN 菜單參考；Grab 實價另計）",
       "address": "10/2 Ratchaprarop Rd, Thanon Phaya Thai, Ratchathewi, Bangkok 10400（勝利紀念碑／Din Daeng 三角路口分店）",
       "map_url": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJ64rHuC2f4jARWsrgIMsjIZY"
     },
@@ -1070,6 +1070,66 @@
       "price": "ICONSIAM ฿100以下（OpenRice價位帶）",
       "address": "7 Soi Chareonkrung 22, Talat Noi, Bangkok 10100；另 ICONSIAM G樓",
       "map_url": "https://www.google.com/maps/search/?api=1&query=Littlep.bkk%20Talat%20Noi%20Bangkok"
+    },
+    {
+      "area": "曼谷其他區域",
+      "category": "購物伴手禮",
+      "name": "Karmakamet CentralWorld",
+      "priority": "未設定",
+      "dates": "12/15",
+      "description": "東方香氛、復古禮盒；迷你香氛蠟燭、藤條擴香",
+      "hours": "每日 10:00–22:00（官網）",
+      "price": "迷你蠟燭 ฿375／組合 ฿990；190ml 擴香 ฿1,450–1,650（官網）",
+      "address": "CentralWorld 1F Groove Zone G111–112, Rama I Rd, Bangkok 10330",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=Karmakamet%20CentralWorld%20Bangkok&query_place_id=ChIJ0RY35M-e4jAR13lL1kuD9sg"
+    },
+    {
+      "area": "曼谷其他區域",
+      "category": "購物伴手禮",
+      "name": "Phutawan CentralWorld",
+      "priority": "未設定",
+      "dates": "12/15",
+      "description": "Car Diffuser 車用香氛12ml；Forest Parfum Silent Smoke 香水",
+      "hours": "每日 10:00–22:00（店家地圖資訊）",
+      "price": "車用香氛 ฿150（官網）；Silent Smoke ฿1,150（舊型錄參考，現價待確認）",
+      "address": "CentralWorld 1F Hug Thai Zone, 999/9 Rama I Rd, Bangkok 10330",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=Phutawan%20Central%20World%20Bangkok&query_place_id=ChIJgZGrIgCf4jAR7xfr5YywVw0"
+    },
+    {
+      "area": "Siam／Chit Lom",
+      "category": "咖啡甜點",
+      "name": "Bread Ahead（Siam Paragon／EmQuartier）",
+      "priority": "未設定",
+      "dates": "12/15",
+      "description": "焦糖布蕾 Crème Brûlée 甜甜圈；截圖聖誕薑餅限定款",
+      "hours": "Siam Paragon 每日 10:00–22:00（地圖）；EmQuartier 店時間待確認",
+      "price": "焦糖布蕾 ฿150；一般 ฿75–165（2026/6菜單）；薑餅 ฿140（截圖，限定供應待確認）",
+      "address": "Siam Paragon G樓 Gourmet Eats；品牌另列 EmQuartier，樓層待確認",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=Bread%20Ahead%20Siam%20Paragon%20Bangkok&query_place_id=ChIJDUEAbwCf4jARYMDvjxMinBM"
+    },
+    {
+      "area": "Asok／Phrom Phong",
+      "category": "美食餐廳",
+      "name": "Heng Heng Hainanese Chicken Rice（興興海南雞飯）",
+      "priority": "未設定",
+      "dates": "不限日期",
+      "description": "白斬雞飯、炸雞飯、雙拼；沾醬另放避免辣",
+      "hours": "週一至六 11:00–21:00（地圖；其他來源列傍晚營業，週日未列）",
+      "price": "一般雞飯約 ฿50–60（近期評論參考）；雙拼現價待確認",
+      "address": "642, 646 Sukhumvit Rd, Khlong Tan, Khlong Toei, Bangkok 10110；近 BTS Phrom Phong",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=Heng%20Heng%20Hainanese%20Chicken%20Rice%20Bangkok&query_place_id=ChIJNWbygwGf4jARqsQ_F18bG30"
+    },
+    {
+      "area": "曼谷舊城區",
+      "category": "美食餐廳",
+      "name": "Pranakorn Grill（พระนคร กริล）",
+      "priority": "未設定",
+      "dates": "12/16,12/17",
+      "description": "河畔泰式烤肉火鍋吃到飽；豬肉、蝦、魷魚，夕陽景觀",
+      "hours": "每日 16:00–22:00（地圖及近期店家資料）",
+      "price": "截圖 ฿279；2026/9更新文章約 ฿276 含飲料，現價待確認",
+      "address": "Tha Maharaj 2F, 1/11 Maha Rat Rd, Phra Nakhon, Bangkok 10200",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=Pranakorn%20Grill%20Tha%20Maharaj%20Bangkok&query_place_id=ChIJgf3UjWqZ4jARx2GcBjGTMoM"
     }
   ]
 }
