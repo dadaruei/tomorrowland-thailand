@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "google-sheets",
-  "updated": "2026-12-09 06:58",
+  "updated": "2026-12-09 08:17",
   "items": [
     {
       "area": "Asok／Phrom Phong",
@@ -813,9 +813,9 @@
       "name": "Ruan Thai Rayong 2495（Thai House Massage 1952）",
       "priority": "想去 ⭐",
       "dates": "12/10,12/11,12/12,12/13",
-      "description": "傳統泰式木屋與庭園風格按摩；迎賓茶點具特色",
-      "hours": "Tripadvisor 顯示 10:00–23:00；部分公休日資訊待確認",
-      "price": "",
+      "description": "傳統泰式木屋與茶點；泰式、芳療、去角質；評論稱力道可調",
+      "hours": "地圖及Waze 每日10:00–23:00；實際當日待確認",
+      "price": "未找到可核實現行價目；需詢店",
       "address": "12/8 Sukhumvit Road, Soi Nakhon Rayong 18, Noen Phra, Rayong 21000",
       "map_url": "https://www.google.com/maps/search/?api=1&query=Ruan%20Thai%20Rayong%202495%EF%BC%88Thai%20House%20Massage%201952%EF%BC%89%20Rayong%20Thailand"
     },
@@ -825,9 +825,9 @@
       "name": "Bliss Spa Rayong",
       "priority": "想去 ⭐",
       "dates": "12/10,12/11,12/12,12/13",
-      "description": "精緻芳療、運動按摩、泰式按摩；有私人按摩空間",
-      "hours": "官網每日 09:30–21:30",
-      "price": "旅人舒緩90分鐘 ฿1,290",
+      "description": "精緻室內、私人房；芳療、運動、泰式、肩頸、印度頭部按摩",
+      "hours": "官網每日09:30–21:30；地圖時段略異，以官網優先，當日待確認",
+      "price": "官網旅人舒緩及印度頭部各90分鐘฿1,290；2024舊評測芳療60分鐘฿1,290、運動60分鐘฿1,390（現價待詢）",
       "address": "88/97 Thap Ma, Mueang Rayong 21000",
       "map_url": "https://www.google.com/maps/search/?api=1&query=Bliss%20Spa%20Rayong%20Rayong%20Thailand"
     },
@@ -1130,6 +1130,42 @@
       "price": "截圖 ฿279；2026/9更新文章約 ฿276 含飲料，現價待確認",
       "address": "Tha Maharaj 2F, 1/11 Maha Rat Rd, Phra Nakhon, Bangkok 10200",
       "map_url": "https://www.google.com/maps/search/?api=1&query=Pranakorn%20Grill%20Tha%20Maharaj%20Bangkok&query_place_id=ChIJgf3UjWqZ4jARx2GcBjGTMoM"
+    },
+    {
+      "area": "羅勇",
+      "category": "按摩 SPA",
+      "name": "Paris Thai Spa（ปารีสไทยสปา）",
+      "priority": "備選 📌",
+      "dates": "12/10,12/11,12/12,12/13",
+      "description": "泰式庭園、木屋風格、私人房；泰式、芳療、足部按摩",
+      "hours": "地圖每日09:00–22:00；其他來源08:00–21:00或09:00–21:00，先電話確認",
+      "price": "2022年文章列起價฿1,500（療程未明）；現行完整價目未找到",
+      "address": "4/14 Moo 4, Khlong Chang Tai Rd, Thap Ma, Mueang Rayong 21000",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=Paristhaispa%20Rayong%20Thailand&query_place_id=ChIJxbja_Sn7AjERMBwc1zKPedI"
+    },
+    {
+      "area": "羅勇",
+      "category": "按摩 SPA",
+      "name": "Kattleya Spa（แคทลียาสปา）",
+      "priority": "備選 📌",
+      "dates": "12/10,12/11,12/12,12/13",
+      "description": "庭園步道、雙人芳療房、VIP泰式房、按摩浴缸、足部、草藥熱敷",
+      "hours": "地圖週一10:00–21:00，其餘09:00–21:00；其他來源不同，先電話確認",
+      "price": "2026/10/18貼文泰式原價฿350/小時；分享限定優惠฿200/小時（至少2小時），12月是否適用未確認",
+      "address": "4/19 Thap Ma–Nong Sanom, Mueang Rayong 21000",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=Kattleyaspa%20Rayong%20Thailand"
+    },
+    {
+      "area": "羅勇",
+      "category": "按摩 SPA",
+      "name": "Take Anap Relax Spa",
+      "priority": "備選 📌",
+      "dates": "12/10,12/11,12/12,12/13",
+      "description": "Escent Avenue；泰式、運動、芳療、雙人私人房；現代舒適",
+      "hours": "2026/9店家貼文每日10:00–20:00；當日待確認",
+      "price": "2026/9/15泰式90分鐘促銷฿550；12月現價未確認",
+      "address": "45/38 Escent Avenue, Moo 2, Central Rayong 後方",
+      "map_url": "https://maps.app.goo.gl/PkDVegzBUtxPRDWW7?g_st=com.google.maps.preview.copy"
     }
   ]
 }
